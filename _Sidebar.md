@@ -1,3 +1,3 @@
-menu
-page 1
-page 2
+* menu
+* page 1
+* page 2
